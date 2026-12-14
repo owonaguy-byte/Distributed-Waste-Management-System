@@ -1,6 +1,6 @@
 # Guide : Admin & analytics UI (Feature 42)
 
-- **Nom :** Owona Guy Willam
+- **Nom :** Owona Guy William 
 - **Matricule :** ICTU20241631
 - **GitHub :** @owonaguy-byte
 - **Rôle :** DOC, Feature 42 (Admin & analytics UI)
